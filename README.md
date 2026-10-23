@@ -169,11 +169,16 @@ print(msg)
 
 **If you use any content of this repo for your work, please cite the following bib entries:**
 
-    @article{zhao2026advancing,
+    @InProceedings{zhao2026advancing,
       title={Advancing Analytic Class-Incremental Learning through Vision-Language Calibration},
-      author={Binyu Zhao and Wei Zhang and Xingrui Yu and Zhaonian Zou and Ivor Tsang},
-      journal={arXiv preprint arXiv:2602.13670},
-      year={2026}
+      author={Zhao, Binyu and Zhang, Wei and Yu, Xingrui and Zou, Zhaonian and Tsang, Ivor},
+      booktitle={Proceedings of the 43rd International Conference on Machine Learning},
+      pages={162951--162970},
+      year={2026},
+      volume={306},
+      series={Proceedings of Machine Learning Research},
+      month={06--11 Jul},
+      publisher={PMLR}
     }
 
 
